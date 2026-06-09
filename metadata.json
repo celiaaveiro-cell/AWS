@@ -1,0 +1,6 @@
+{
+  "name": "Reporte de Crecimiento AWS",
+  "description": "Panel de control analítico y resumen ejecutivo de crecimiento mensual de la plataforma AWS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
